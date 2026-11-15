@@ -1,0 +1,134 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+
+
+/* Apply to ALL elements on the page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* The whole page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: darkcyan;
+    
+}
+
+
+
+/* The white box that holds the form */
+main.card {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+
+/* The "Sign In" title */
+form h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f3d2e;
+    text-align: center;
+    margin-bottom: 0.4rem;
+}
+
+
+/* The description text under the title */
+form .text {
+    font-size: 0.9rem;
+    color: #666;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+
+/* Each group of label + input box */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-bottom: 1.1rem;
+}
+
+
+/* It gonna labels the (Full Name, Age, Birth Date) */
+.field label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #333;
+}
+
+
+/* Input boxes */
+.field input {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.95rem;
+    color: #222;
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+
+/* The gray hint text inside the box (like "Age") */
+.field input::placeholder {
+    color: #aaa;
+}
+
+
+/* When the user clicks inside the input box */
+.field input:focus {
+    border-color: seagreen;
+    box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.2);
+}
+
+
+/* Birth Year Verify the button */
+#submitBtn {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background: seagreen;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+
+/* When the mouse is over the button */
+#submitBtn:hover {
+    background: #25724a;
+}
+
+
+/* if user the button is being clicked */
+#submitBtn:active {
+    transform: scale(0.98);
+}
+
+
+/* resultMessage it will Verified / Denied message under the button */
+#resultMessage {
+    text-align: center;
+    line-height: 1.5;
+}
+
