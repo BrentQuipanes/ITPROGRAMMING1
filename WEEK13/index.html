@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Record List Manager</title>
+      <link rel="stylesheet" href="style.css">
+
+</head>
+  <body>
+  <h1>Student Record Manager</h1>
+
+  <!-- ADD form -->
+  <div class="box">
+    <h2>Add a Record</h2>
+    Name: <input type="text" id="addName">
+    Course: <input type="text" id="addCourse">
+    Grade: <input type="number" id="addGrade">
+    <button onclick="addRecord()">Add</button>
+  </div>
+
+  <!-- EDIT control -->
+  <div class="box">
+    <h2>Edit a Grade</h2>
+    Record ID: <input type="number" id="editId">
+    New Grade: <input type="number" id="editGrade">
+    <button onclick="editRecord()">Edit</button>
+  </div>
+
+  <!-- REMOVE control -->
+  <div class="box">
+    <h2>Remove a Record</h2>
+    Record ID: <input type="number" id="removeId">
+    <button onclick="removeRecord()">Remove</button>
+  </div>
+
+  <p id="message"></p>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Name</th><th>Course and Section</th><th>Grade</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <script src="app.js"></script>
+</body>
+</html>

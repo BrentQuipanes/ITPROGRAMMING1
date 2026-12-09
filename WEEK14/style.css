@@ -1,0 +1,49 @@
+body { 
+
+    font-family: Arial, sans-serif; 
+    margin: 20px; 
+    background: #f4f4f4;
+
+}
+
+
+table { 
+
+    border-collapse: collapse; 
+    background: white; 
+    margin-top: 10px;
+
+}
+
+
+th, td { 
+
+    border: 1px solid #999; 
+    padding: 6px 12px; 
+    text-align: left; 
+
+}
+
+
+th { 
+
+    background: #ddd; 
+
+}
+
+
+input, button { 
+
+    padding: 5px; 
+    margin: 3px;
+
+}
+
+.box { 
+    
+    background: white; 
+    padding: 10px; 
+    margin-bottom: 15px; 
+    border: 1px solid #ccc;
+
+}

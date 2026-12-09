@@ -39,7 +39,7 @@ document.getElementById("subjectBtn").addEventListener("click", function () {
     const newSubjects = ["IT104", "IT105", "GEN07", "GEN08", "PE002"];
 
     for (let i = 0; i < newSubjects.length; i++) {
-        subjects[i] = newSubjects[i];   // replace position i
+        subjects[i] = newSubjects[i];    // replace position i
     }
 
     showSubjects();

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Based List Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Laboratory 14 - Student List Manager</h1>
+
+    <!-- ADD: form for a new student -->
+    <div class="box">
+    <h2>Add a Student</h2>
+        Name: <input type="text" id="addName">
+        Course: <input type="text" id="addCourse">
+        Grade: <input type="number" id="addGrade">
+    <button onclick="addRecord()">Add</button>
+    </div>
+
+    <!-- REMOVE: type the id of the student to remove -->
+    <div class="box">
+    <h2>Remove a Student</h2>
+
+        Student ID: <input type="number" id="removeId">
+
+    <button onclick="removeRecord()">Remove</button>
+    </div>
+
+
+
+    <!-- SEARCH: type part of a name -->
+    <div class="box">
+        <h2>Search by Name</h2>
+        <input type="text" id="searchBox" placeholder="type a name...">
+        <button onclick="searchRecord()">Search</button>
+        <button onclick="showAll()">Show All</button>
+    </div>
+
+    <!-- SORT: three sort buttons -->
+    <div class="box">
+        <h2>Sort</h2>
+        <button onclick="sortGradeAsc()">Grade: Low to High</button>
+        <button onclick="sortGradeDesc()">Grade: High to Low</button>
+        <button onclick="sortName()">Name: A to Z</button>
+    </div>
+
+    <p id="message"></p>
+
+    <!-- The table. The rows are filled in by script.js -->
+    <table>
+    <thead>
+    <tr><th>ID</th><th>Name</th><th>Course And Section</th><th>Grade</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+</table>
+<script src="app.js"></script>
+</body>
+</html>
